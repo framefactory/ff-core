@@ -2,12 +2,9 @@
     "extends": "../tsconfig.base.json",
 
     "compilerOptions": {
-        "target": "ES2022",
-        "module": "NodeNext",
-        "moduleResolution": "NodeNext",
-
         "outDir": "../build/test",
         "rootDir": ".",
+        "types": [ "mocha" ],
     },
     "files": [
         "index.ts"

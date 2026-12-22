@@ -1,6 +1,10 @@
 {
     "compilerOptions": {
-        //"strict": true,
+        "target": "ES2022",
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+
+        "strict": false,
         "allowJs": true,
         "checkJs": true,
         "skipLibCheck": true,

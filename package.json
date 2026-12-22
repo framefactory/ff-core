@@ -29,20 +29,16 @@
   "files": [
     "build/types/**/*",
     "build/esm/**/*",
-    "build/cjs/**/*",
     "src/**/*"
   ],
   "exports": {
     "./*": {
       "types": "./build/types/*",
-      "import": "./build/esm/*",
-      "require": "./build/cjs/*"
+      "import": "./build/esm/*"
     }
   },
   "scripts": {
-    "build": "pnpm build:cjs && pnpm build:esm",
-    "build:esm": "tsc -b tsconfig.json",
-    "build:cjs": "tsc -b tsconfig.cjs.json",
+    "build": "tsc -b tsconfig.json",
     "clean": "rm -rf ./build",
     "test": "rm -rf ./build/test && tsc -b test && mocha -c --ui tdd build/test/index.js"
   },
@@ -51,6 +47,6 @@
     "@types/mocha": "^10.0.10",
     "chai": "^5.2.1",
     "mocha": "^11.7.1",
-    "typescript": "^5.9.2"
+    "typescript": "^6.0.3"
   }
 }
